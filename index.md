@@ -13,4 +13,4 @@ The ENGR 101 Fall 2026 class, Oglala Lakota College.
 | Taylor Sierra | Team Project Leader, i like frogs.| gnuskathozi     |
 | Jason Tinant  | Civil Engineering | cjtinant |
 | Asia Shangreau | stuff/thing | Asia Shangreau |
-| JayShaun Morrisette | Civil Engineering | JayShaun Morrisette |
+| JayShaun Morrisette | Civil Engineering | JayShaun15 |
