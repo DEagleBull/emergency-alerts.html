@@ -4,5 +4,6 @@ This project serves as an alert system for the Pine Ridge Reservation that broad
 ## More information about this project
 - [Project](project.md)
 - [Responsibility and sources](responsibility-sources.md)
+
 ## Credits
 The ENGR 101 Fall 2026 class, Oglala Lakota College.
