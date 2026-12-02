@@ -10,4 +10,5 @@ The ENGR 101 Fall 2026 class, Oglala Lakota College.
 
 | Name          | Discipline or interests  | GitHub Username | 
 | ------------- | ------------------------ | --------------- | 
-| Taylor Sierra | <yur interest>                 | gnuskathozi  | 
+| Taylor Sierra | <yur interest>           | gnuskathozi     |
+| Jason Tinant  | Civil Engineering | cjtinant |
