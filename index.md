@@ -12,3 +12,4 @@ The ENGR 101 Fall 2026 class, Oglala Lakota College.
 | ------------- | ------------------------ | --------------- | 
 | Taylor Sierra | <yur interest>           | gnuskathozi     |
 | Jason Tinant  | Civil Engineering | cjtinant |
+| Asia Shangreau | stuff/thing | Asia Shangreau |
