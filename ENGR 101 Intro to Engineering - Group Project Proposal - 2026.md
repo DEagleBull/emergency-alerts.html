@@ -14,17 +14,13 @@ Our intention is not to replace existing emergency services, 911, radio broadcas
 
 Through this proposal, we hope to explain the need for accessible emergency information, present our goals and objectives, and show how an online emergency bulletin system could benefit the Pine Ridge Reservation. We would appreciate your consideration and the opportunity to work with the department to explore the development of this project.
 
-##**Problems the Website Would Help Resolve**
+## Problems the Website Would Help Resolve
 
 There are several communication challenges that this project is intended to address. One of the biggest concerns is that residents living in rural areas may not always have reliable cell phone service. This can make it difficult to receive phone calls, text messages, and other emergency notifications. Even when emergency information is available, there is no guarantee that everyone throughout the reservation will receive it at the same time.
 
-**Limited Cell Phone Service**
+- **Limited Cell Phone Service:** Some residents live in areas where cell phone coverage is unreliable or unavailable. This can make it difficult to receive emergency alerts through traditional phone-based notification systems. Our project would provide another way to access emergency information through an internet connection without depending entirely on cell phone service.
 
-Some residents live in areas where cell phone coverage is unreliable or unavailable. This can make it difficult to receive emergency alerts through traditional phone-based notification systems. Our project would provide another way to access emergency information through an internet connection without depending entirely on cell phone service.
-
-**Lack of Centralized Emergency Information**
-
-Emergency information can be shared through different sources, including social media, radio broadcasts, word of mouth, and public announcements. When information is spread across multiple platforms, it can become difficult for residents to know where to find accurate and updated information. Having one central website would give community members a place to check for official emergency announcements.
+- **Lack of Centralized Emergency Information:** Emergency information can be shared through different sources, including social media, radio broadcasts, word of mouth, and public announcements. When information is spread across multiple platforms, it can become difficult for residents to know where to find accurate and updated information. Having one central website would give community members a place to check for official emergency announcements.
 
 **Delays in Receiving Important Information**
 
