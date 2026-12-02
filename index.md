@@ -7,3 +7,7 @@ This project serves as an alert system for the Pine Ridge Reservation that broad
 
 ## Credits
 The ENGR 101 Fall 2026 class, Oglala Lakota College.
+
+| Name          | Discipline or interests  | GitHub Username | 
+| ------------- | ------------------------ | --------------- | 
+| Taylor Sierra | <yur interest>                 | gnuskathozi  | 
