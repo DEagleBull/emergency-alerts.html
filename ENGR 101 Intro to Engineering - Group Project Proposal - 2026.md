@@ -22,21 +22,15 @@ There are several communication challenges that this project is intended to addr
 
 - **Lack of Centralized Emergency Information:** Emergency information can be shared through different sources, including social media, radio broadcasts, word of mouth, and public announcements. When information is spread across multiple platforms, it can become difficult for residents to know where to find accurate and updated information. Having one central website would give community members a place to check for official emergency announcements.
 
-**Delays in Receiving Important Information**
+- **Delays in Receiving Important Information:** During severe weather or other emergencies, delays in communication can put people at risk. Residents need to know when roads are closed, when an area is unsafe, or when emergency services are responding to a situation. A website that can be updated by authorized personnel would help make important information available as quickly as possible.
 
-During severe weather or other emergencies, delays in communication can put people at risk. Residents need to know when roads are closed, when an area is unsafe, or when emergency services are responding to a situation. A website that can be updated by authorized personnel would help make important information available as quickly as possible.
+- **Communication Challenges in Rural Communities:** The Pine Ridge Reservation covers a large geographic area, and residents are spread across multiple communities. Reaching everyone through traditional communication methods can be challenging. An online information system would provide another resource that residents could access from different locations as long as they have an internet connection.
 
-**Communication Challenges in Rural Communities**
-
-The Pine Ridge Reservation covers a large geographic area, and residents are spread across multiple communities. Reaching everyone through traditional communication methods can be challenging. An online information system would provide another resource that residents could access from different locations as long as they have an internet connection.
-
-**Limited Community Involvement in Reporting Local Conditions**
-
-Community members are often the first people to notice problems in their surrounding areas. This could include flooding, dangerous road conditions, fallen trees, or other hazards. Including a citizen science feature would give residents a way to report these conditions and contribute information that could help the community and emergency responders.
+- **Limited Community Involvement in Reporting Local Conditions:** Community members are often the first people to notice problems in their surrounding areas. This could include flooding, dangerous road conditions, fallen trees, or other hazards. Including a citizen science feature would give residents a way to report these conditions and contribute information that could help the community and emergency responders.
 
 The website would not replace emergency services or existing emergency notification systems. Instead, it would provide an additional resource that helps connect important information with the people who need it.
 
-##**Research and Background: Why the Pine Ridge Reservation Needs Accessible Emergency Information**
+## Research and Background: Why the Pine Ridge Reservation Needs Accessible Emergency Information
 
 Accessible emergency information is especially important for communities that cover large rural areas and experience challenges with communication infrastructure. The Pine Ridge Reservation is located in southwestern South Dakota that includes multiple communities spread across a large geographic area. Distance, infrastructure, and access to reliable communication can all play a role and affect how quickly residents receive important information.
 
@@ -44,13 +38,9 @@ According to information from the Oglala Sioux Tribe, the Pine Ridge Reservation
 
 There are several reasons why having another emergency information resource could benefit the reservation.
 
-**Rural Location and Communication Barriers**
+- **Rural Location and Communication Barriers:** Residents living in rural areas may have difficulty receiving information because of limited cell phone coverage, long distances between communities, and differences in access to communication services. When an emergency happens, people need & deserve to know what is happening around them and what steps they should take. Having an online bulletin system would provide another place for residents to check for emergency updates.
 
-Residents living in rural areas may have difficulty receiving information because of limited cell phone coverage, long distances between communities, and differences in access to communication services. When an emergency happens, people need & deserve to know what is happening around them and what steps they should take. Having an online bulletin system would provide another place for residents to check for emergency updates.
-
-**Severe Weather and Environmental Conditions**
-
-South Dakota experiences severe weather conditions that can create dangerous situations for rural communities. These conditions can include blizzards, extreme cold, strong winds, thunderstorms, flooding, and hazardous road conditions. Residents may need to travel long distances between communities, knowing about road closures and dangerous weather conditions is important for people's overall safety.
+- **Severe Weather and Environmental Conditions:** South Dakota experiences severe weather conditions that can create dangerous situations for rural communities. These conditions can include blizzards, extreme cold, strong winds, thunderstorms, flooding, and hazardous road conditions. Residents may need to travel long distances between communities, knowing about road closures and dangerous weather conditions is important for people's overall safety.
 
 An emergency bulletin website could provide information about:
 
@@ -66,17 +56,11 @@ An emergency bulletin website could provide information about:
 
 * Evacuation notices and public safety announcements.
 
-**Large Geographic Area and Community Access**
+- **Large Geographic Area and Community Access:** Because the reservation includes multiple communities spread across a large area, sharing emergency information with everyone can be challenging. An online system could help provide the same information to residents regardless of which community they live in. This could also help reduce confusion when emergency information is being shared through multiple sources.
 
-Because the reservation includes multiple communities spread across a large area, sharing emergency information with everyone can be challenging. An online system could help provide the same information to residents regardless of which community they live in. This could also help reduce confusion when emergency information is being shared through multiple sources.
+- **Access to Reliable and Updated Information:** During emergencies, misinformation can spread quickly, especially through social media and word of mouth. Having a website managed by authorized personnel would provide a place where residents can look for verified information. It would also help establish a recognizable source for official updates from the appropriate emergency response departments.
 
-**Access to Reliable and Updated Information**
-
-During emergencies, misinformation can spread quickly, especially through social media and word of mouth. Having a website managed by authorized personnel would provide a place where residents can look for verified information. It would also help establish a recognizable source for official updates from the appropriate emergency response departments.
-
-**Community Participation and Citizen Science**
-
-Another important reason for this project is that community members have valuable knowledge about the areas where they live. Residents may notice changing weather conditions, flooding, road damage, or other safety concerns before that information reaches emergency personnel.
+- **Community Participation and Citizen Science:** Another important reason for this project is that community members have valuable knowledge about the areas where they live. Residents may notice changing weather conditions, flooding, road damage, or other safety concerns before that information reaches emergency personnel.
 
 A citizen science feature would allow residents to contribute observations and reports. This information could help create a better understanding of conditions throughout the reservation. Reports would need to be reviewed before being treated as verified emergency information.
 
@@ -90,13 +74,13 @@ Based on this research, we believe an emergency bulletin website could be a usef
 
 One important thing to consider is that not every resident has internet access. Therefore, our website would need to be part of a larger communication system rather than the only source of emergency information.
 
-##**Project Goals**
+## Project Goals
 
 The main goal of this project is to develop an accessible online emergency bulletin broadcast system that can provide residents of the Pine Ridge Reservation with important and updated emergency information.
 
 We want to create a website that is easy to use, available to the public, and capable of sharing information about emergencies throughout the reservation. We also want to create a system that allows authorized personnel to update information while giving community members an opportunity to report local conditions through a citizen science feature.
 
-**Our overall goals include:**
+- **Our overall goals include:**
 
 1. Improve Emergency Communication: Provide residents with another way to receive emergency announcements, weather alerts, road closures, and public safety information.
 
@@ -110,11 +94,11 @@ We want to create a website that is easy to use, available to the public, and ca
 
 6. Build Partnerships With Local Leadership: Work with the Chief of Police and other appropriate tribal departments to determine how the website could be developed, managed, and maintained.
 
-##**Project Objectives (Optional Just an idea that I threw together can change where is needed)**
+## Project Objectives (Optional Just an idea that I threw together can change where is needed)
 
 To accomplish these goals, our group has identified several objectives that will help guide the development of the website.
 
-**Objective 1: Develop an Emergency Bulletin Dashboard**
+- **Objective 1: Develop an Emergency Bulletin Dashboard:**
 
 * Create a website that displays current emergency announcements and public safety information.
 
@@ -124,7 +108,7 @@ To accomplish these goals, our group has identified several objectives that will
 
 * Include the date and time each announcement was posted or updated.
 
-**Objective 2: Create an Accessible Website**
+- **Objective 2: Create an Accessible Website:**
 
 * Design the website to work on computers, tablets, and smartphones.
 
@@ -136,7 +120,7 @@ To accomplish these goals, our group has identified several objectives that will
 
 * Make important information accessible without requiring residents to create an account.
 
-**Objective 3: Include a Citizen Science Reporting Feature**
+- **Objective 3: Include a Citizen Science Reporting Feature:**
 
 * Allow community members to submit observations about local environmental and safety conditions.
 
@@ -148,7 +132,7 @@ To accomplish these goals, our group has identified several objectives that will
 
 * Protect the privacy of residents and avoid publicly displaying sensitive personal information.
 
-**Objective 4: Establish an Emergency Information Management System**
+- **Objective 4: Establish an Emergency Information Management System:**
 
 * Provide authorized personnel with a way to post, edit, and remove emergency announcements.
 
@@ -160,7 +144,7 @@ To accomplish these goals, our group has identified several objectives that will
 
 * Establish clear guidelines for who is allowed to publish official alerts.
 
-**Objective 5: Work With the Pine Ridge Police Department**
+- **Objective 5: Work With the Pine Ridge Police Department:**
 
 * Explore the possibility of using the existing police department website or integrating our project into an existing platform.
 
@@ -172,7 +156,7 @@ To accomplish these goals, our group has identified several objectives that will
 
 * Explore the possibility of having the department use the dashboard as an additional way to distribute emergency information.
 
-**Objective 6: Test and Evaluate the Website**
+- **Objective 6: Test and Evaluate the Website:**
 
 * Test the website to make sure it works on different devices and internet connections.
 
@@ -184,7 +168,7 @@ To accomplish these goals, our group has identified several objectives that will
 
 * Make improvements based on the feedback received.
 
-##**Expected Outcomes**
+## Expected Outcomes
 
 By completing this project, we hope to develop a working framework for an emergency bulletin broadcast website that could eventually be used by the Pine Ridge Reservation.
 
@@ -204,7 +188,7 @@ Some of the expected outcomes include:
 
 Ultimately, we want this project to help make emergency information more accessible to everyone. We understand that technology alone cannot solve every communication problem, especially in rural areas where internet access can also be limited. However, we believe that creating another way to share important information could make a positive difference for the community.
 
-##**Collaboration and Implementation With the Pine Ridge Police Department**
+## Collaboration and Implementation With the Pine Ridge Police Department
 
 As part of this project, our group would like to explore the possibility of working with the Pine Ridge Police Department to determine how this emergency bulletin system could be implemented.
 
@@ -218,7 +202,7 @@ We would also like to discuss the possibility of having the police department or
 
 We hope this project could become a useful resource for the reservation and help improve the way emergency information is shared with residents, especially those living in rural communities.
 
-##**Conclusion**
+## Conclusion
 
 Our goal with this project is to create another way for residents of the Pine Ridge Reservation to access important emergency information. We believe that having a centralized website with an emergency bulletin dashboard and citizen science reporting feature could and would help improve communication throughout the reservation.
 
@@ -228,7 +212,7 @@ We understand that this website would need support, cooperation, and approval fr
 
 Ultimately, we want to develop something that is useful to the community, easy to access, and capable of growing into a resource that can support emergency communication throughout the Pine Ridge Reservation.
 
-#**Research Sources**
+## Research Sources
 
 1\. Oglala Sioux Tribe – Official Website.Information about the reservation's geography, districts,  and communities.
 
