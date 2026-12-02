@@ -1,16 +1,18 @@
-# Pine Ridge Alert
-This project serves as an alert system for the Pine Ridge Reservation that broadcasts information of advisories and hazards as well as preparedness action that is needed by the entire community. The alerts that are issued are from local authorities, emergency management, and the National Weather Service office located in Rapid City, South Dakota(UNR).
+# [Project name]
 
-## More information about this project
-- [Project](project.md)
-- [Responsibility and sources](responsibility-sources.md)
+[In one or two sentences, explain the need your project addresses, who it serves,
+and what the class proposes to do.]
+
+## Explore the project
+
+- [Project](project.md) — the need, the options the class compared, the evidence
+  behind the choice, and the test planned for next semester.
+- [Responsibility and sources](responsibility-sources.md) — how a Lakota value
+  and responsibility to affected people shaped a project decision, and the
+  sources used in the work.
 
 ## Credits
-The ENGR 101 Fall 2026 class, Oglala Lakota College.
 
-| Name          | Discipline or interests  | GitHub Username | 
-| ------------- | ------------------------ | --------------- | 
-| Taylor Sierra | Team Project Leader, i like frogs.| gnuskathozi     |
-| Jason Tinant  | Civil Engineering | cjtinant |
-| Asia Shangreau | stuff/thing | Asia Shangreau |
-| JayShaun Morrisette | Civil Engineering | JayShaun15 |
+The ENGR 101 Fall 2026 class at Oglala Lakota College.
+
+<!-- If you want to be named on the public site, add only your own name here. -->
