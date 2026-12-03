@@ -1,18 +1,19 @@
-# [Project name]
+# Pine Ridge Alert
 
-[In one or two sentences, explain the need your project addresses, who it serves,
-and what the class proposes to do.]
+The purposes of this project is to inform and prepare for residents within the Pine
+Ridge Reservation in South Dakota. The class is proposing an alert system that local
+authorities can broadcast from during an actual emergency.
 
-## Explore the project
+## More Information about this project through these pages:
 
 - [Project](project.md) — the need, the options the class compared, the evidence
-  behind the choice, and the test planned for next semester.
+  behind the choice, and planned testing.
 - [Responsibility and sources](responsibility-sources.md) — how a Lakota value
   and responsibility to affected people shaped a project decision, and the
   sources used in the work.
 
 ## Credits
 
-The ENGR 101 Fall 2026 class at Oglala Lakota College.
+This project was made in part by the ENGR 101 Fall 2026 class at Oglala Lakota College.
 
 <!-- If you want to be named on the public site, add only your own name here. -->
