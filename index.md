@@ -14,6 +14,6 @@ authorities can broadcast from during an actual emergency.
 
 ## Credits
 
-This project was made in part by the ENGR 101 Fall 2026 class at Oglala Lakota College.
+This project was made in part by the ENGR 101 Fall 2026 class at Oglala Lakota College within the Math, Science, and Technology Department.
 
 <!-- If you want to be named on the public site, add only your own name here. -->
