@@ -2,7 +2,7 @@
 With this project coming into full fruition, as the class, we created an outcome that meets the goal alongside with our future partnerships. The outcome of platforming a website that provide emergency information that is significant for the survival and to prepare our tribal communities for any warnings for the area. Another outcome of this project is to bring our communities together and provide them with a report forum to which residents can provide local information of any weather event occurring within their area.
 
 ## Need and requirements
-In order to get a perspective of the need of this project, much of it's priority is to maintain a collaboration of our work as well as assistance from tribal leaders, law enforcement, emergency management, and local members of the community. It is not only a need, it also a requirment that is 
+In order to get a perspective of the need of this project, much of it's priority is to maintain a collaboration of our work as well as assistance from tribal leaders, law enforcement, emergency management, and local members of the community. It is not only a need, it also a requirement that is 
 ## Alternatives and analysis (the choice and what supports it)
 
 ### Plan for after the semester (the planned small test)
