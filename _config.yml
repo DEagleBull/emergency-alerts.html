@@ -6,6 +6,10 @@ logo: "/img/olc-logo.png"
 repository: project_thosa_group-ENGR101
 github_username: gnuskathozi
 
+plugins:
+  - jekyll-remote-theme
+  - jekyll-include-cache
+  
 defaults:
   - scope:
       path: ""
