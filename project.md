@@ -4,7 +4,6 @@ With this project coming into full fruition, as the class, we created an outcome
 ## Need and requirements
 
 ## Alternatives and Analysis (the choice and what supports it)
-As owner of the repository, the initial idea was to create a network connection system that would give information on a Wi-fi Network Connection. With this alternative which became my plan than what I had originally, the one value that I have kept in my mind was Wisdom(Wóksape). What this means to me is not the importance of knowing everything around me, what is significant is to have the knowledge of design and purpose of nature and life alike. With the word "inform" in my head, the importance to create this website to inform and prepare our communities with the intentions of safety in mind became a concept that is not worth stopping at all.
 
 ### Plans after this semester (the planned small test)
 The plan of this project as it is in further development is to set up a planned test under the guise of a testing message
