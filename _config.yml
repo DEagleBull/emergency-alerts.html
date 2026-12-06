@@ -9,6 +9,7 @@ github_username: gnuskathozi
 plugins:
   - jekyll-remote-theme
   - jekyll-include-cache
+  - jekyll-feed
   
 defaults:
   - scope:
