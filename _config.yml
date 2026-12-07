@@ -1,9 +1,9 @@
 remote_theme: "mmistakes/minimal-mistakes@4.28.1"
-minimal_mistakes_skin: "sapphire blue"
+minimal_mistakes_skin: "aqua"
 locale: en-US
 title: Pine Ridge Alert
 logo: "/img/olc-logo.png"
-repository: project_thosa_group-ENGR101
+repository: gnuskathozi/project_thosa_group-ENGR101
 github_username: gnuskathozi
 
 plugins:
