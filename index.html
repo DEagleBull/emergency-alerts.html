@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pine Ridge Community Emergency, Weather & Road Alert Map</title>
+        header h1 { margin: 0; font-size: 1.5rem; }
+        header p { margin: 0.25rem 0 0; font-size: 0.9rem; color: var(--muted); }
+        .header-actions { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+        #critical-banner {
+            display: none;
+            background: var(--red-dark);
+            color: #fff;
+            padding: 1rem 1.25rem;
+            border-radius: 8px;
+            margin-top: 1rem;
+            font-weight: 700;
+            box-shadow: 0 3px 8px rgba(164, 14, 38, 0.25);
+        }
+        .town-bar {
+            display: flex;
+            gap: 0.4rem;
+            flex-wrap: wrap;
+            align-items: center;
+            margin-top: 1rem;
+            padding: 0.6rem 0.75rem;
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+        }
+        .town-bar span {
+            font-size: 0.82rem;
+            font-weight: 700;
+            color: var(--muted);
+            margin-right: 0.25rem;
+        }
+        .town-btn {
+            padding: 0.35rem 0.65rem;
+            font-size: 0.82rem;
+            background: #f6f8fa;
+            border: 1px solid var(--border);
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: 600;
+        }
+        .town-btn:hover { background: #eaeef2; }
+        .main-grid {
+            display: grid;
+            grid-template-columns: 1.35fr 1fr;
+            gap: 1.25rem;
+            margin-top: 1rem;
+        <h1>Pine Ridge Emergency, Weather &amp; Road Map</h1>
+        <p>Live SD &amp; NE Border Weather Advisories, Road Closures &amp; Law Enforcement Alerts</p>
+    </div>
+    <div class="header-actions">
+        <button class="btn-secondary" onclick="enableBrowserAlerts()">Enable Pop-Up Alerts</button>
+        <button class="btn-outline" onclick="centerOnUser()">Center on My GPS</button>
+    </div>
+</header>
+
+<div id="critical-banner"></div>
+
+<div class="town-bar">
+    <span>Jump to Community:</span>
+    <button type="button" class="town-btn" onclick="jumpTo(43.0255, -102.5563, 12)">Pine Ridge</button>
+    <button type="button" class="town-btn" onclick="jumpTo(43.4250, -102.1774, 12)">Kyle</button>
+    <button type="button" class="town-btn" onclick="jumpTo(43.5703, -101.6596, 12)">Wanblee</button>
+    <button type="button" class="town-btn" onclick="jumpTo(43.2358, -102.4563, 12)">Manderson</button>
+    <button type="button" class="town-btn" onclick="jumpTo(43.1753, -101.7335, 12)">Martin</button>
+    <button type="button" class="town-btn" onclick="jumpTo(42.8294, -102.9999, 12)">Chadron, NE</button>
+    <button type="button" class="town-btn" onclick="jumpTo(43.2500, -102.3000, 9)">Full Reservation View</button>
+</div>
+
+<div class="main-grid">
+    <div>
+        <div class="map-toolbar">
+            <button type="button" class="btn-outline" id="drawModeBtn" onclick="toggleDrawMode()">
+                Map Click Mode: Single Location Pin
+            </button>
+            <button type="button" class="btn-outline" id="undoBtn" style="display:none;" onclick="undoRoutePoint()">
+                Undo Last Route Point
+            </button>
+            <button type="button" class="btn-outline" onclick="clearDraftShapes()">
+                Clear Map Selection
+            </button>
+        </div>
+        <div id="map"></div>
+        <p id="map-instructions" style="font-size:0.84rem; color:var(--muted); margin-top:0.5rem;">
+            Click anywhere on the map to drop a hazard pin. Red/orange shaded zones show live National Weather Service alerts for SD &amp; NE border counties.
+        </p>
+    </div>
+
+    <div class="card">
+        <div class="tabs">
+            <button type="button" class="tab-btn active" id="tabCommunity" onclick="switchTab('community')">
+                Report Road / Weather
+            </button>
+            <button type="button" class="tab-btn dispatch-tab" id="tabDispatch" onclick="switchTab('dispatch')">
+                Police Dispatch Portal
+            </button>
+        </div>
+
+        <form id="communityForm" onsubmit="submitCommunityAlert(event)">
+            <select id="commCategory">
+                <option value="Road Condition">Road Condition / Closure</option>
+                <option value="Severe Weather">Severe Weather Impact</option>
+                <option value="Local Hazard">Downed Power Line / Local Hazard</option>
+            </select>
+            <select id="commDirective">
+                <option value="DO NOT DRIVE - ROAD CLOSED">DO NOT DRIVE (Closed / Impassable)</option>
+                <option value="HAZARDOUS DRIVING - ICE / SNOW">Hazardous (Black Ice / Snow / Flooding)</option>
+                <option value="OPEN WITH CAUTION" selected>Open with Caution</option>
+            </select>
+            <input type="text" id="commTitle" placeholder="Headline (e.g., Black Ice on US-18, Drifted Snow on BIA-27)" required>
+            <input type="text" id="commLocation" placeholder="Highway, BIA Route, Mile Marker, or Community" required>
